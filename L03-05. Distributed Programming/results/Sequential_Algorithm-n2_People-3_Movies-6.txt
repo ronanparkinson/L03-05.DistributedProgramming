@@ -1,0 +1,15 @@
+
+--------------------
+ FILE RESULTS
+--------------------
+../input_files/file_1.txt --> 2.86102294921875e-06 seconds, 9 inversions
+../input_files/file_2.txt --> 1.9073486328125e-06 seconds, 13 inversions
+../input_files/file_3.txt --> 9.5367431640625e-07 seconds, 5 inversions
+
+--------------------
+ TIMES
+--------------------
+TOTAL TIME = 5.7220458984375e-06 seconds
+
+CONCURRENCY TIME = 5.7220458984375e-06 seconds
+Time Core 0 = 5.7220458984375e-06 seconds

@@ -1,0 +1,32 @@
+
+--------------------
+ FILE RESULTS
+--------------------
+../input_files/file_1.txt --> 0.013226985931396484 seconds, 254384 inversions
+../input_files/file_10.txt --> 0.013297080993652344 seconds, 247635 inversions
+../input_files/file_11.txt --> 0.013356924057006836 seconds, 256774 inversions
+../input_files/file_12.txt --> 0.013461828231811523 seconds, 249476 inversions
+../input_files/file_13.txt --> 0.01400613784790039 seconds, 260871 inversions
+../input_files/file_14.txt --> 0.01321721076965332 seconds, 251058 inversions
+../input_files/file_15.txt --> 0.01311802864074707 seconds, 245163 inversions
+../input_files/file_16.txt --> 0.01342010498046875 seconds, 249405 inversions
+../input_files/file_17.txt --> 0.013571023941040039 seconds, 249409 inversions
+../input_files/file_18.txt --> 0.0131378173828125 seconds, 247686 inversions
+../input_files/file_19.txt --> 0.012927055358886719 seconds, 244582 inversions
+../input_files/file_2.txt --> 0.013226032257080078 seconds, 247951 inversions
+../input_files/file_20.txt --> 0.013306856155395508 seconds, 240624 inversions
+../input_files/file_3.txt --> 0.013107061386108398 seconds, 250697 inversions
+../input_files/file_4.txt --> 0.013363122940063477 seconds, 247384 inversions
+../input_files/file_5.txt --> 0.013021230697631836 seconds, 243633 inversions
+../input_files/file_6.txt --> 0.013355016708374023 seconds, 243958 inversions
+../input_files/file_7.txt --> 0.013128995895385742 seconds, 237574 inversions
+../input_files/file_8.txt --> 0.013345956802368164 seconds, 247459 inversions
+../input_files/file_9.txt --> 0.01359105110168457 seconds, 254277 inversions
+
+--------------------
+ TIMES
+--------------------
+TOTAL TIME = 0.2661855220794678 seconds
+
+CONCURRENCY TIME = 0.2661855220794678 seconds
+Time Core 0 = 0.2661855220794678 seconds
